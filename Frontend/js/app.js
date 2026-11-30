@@ -12,7 +12,7 @@ const usuario = obtenerSesion() || { nombre: '', email: '', modo: 'local' };
 const modoServidor = usuario.modo === 'servidor';
 
 // Datos de la empresa (si cambia la dirección del local, se cambia solo acá)
-const EMPRESA = { razonSocial: 'ECOControl S.R.L.', local: 'Buenos Aires, Argentina' };
+const EMPRESA = { razonSocial: 'ECOControl S.R.L.', local: 'Calle 1136 N.º 4390, Ingeniero Allan, Buenos Aires' };
 document.querySelectorAll('.local-empresa').forEach(function (e) { e.textContent = EMPRESA.local; });
 
 // Pago simulado: no se cobra nada ni se piden datos de tarjeta
